@@ -16,7 +16,7 @@ async function renderStoryboard(storyboardPath) {
   await page.setViewport({ width: 720, height: 1280, deviceScaleFactor: 1 });
 
   let frameIndex = 0;
-  const fps = storyboard.fps || 30;
+  const fps = storyboard.fps || 60;
 
   for (const shot of storyboard.shots) {
     const totalFrames = Math.max(1, Math.round((shot.duration || 2) * fps));
