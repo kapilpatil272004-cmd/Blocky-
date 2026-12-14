@@ -7,7 +7,7 @@ def build_video(storyboard_path, vo_path, output_path):
     with open(storyboard_path, 'r', encoding='utf-8') as f:
         sb = json.load(f)
 
-    fps = sb.get('fps', 30)
+    fps = sb.get('fps', 60)
     # 1. Stitch rendered frames into raw silent MP4
     raw_video = 'raw_render.mp4'
     cmd_stitch = [
